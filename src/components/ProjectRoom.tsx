@@ -55,6 +55,26 @@ function MockupWidgetPreview({ type }: { type: MockupPreviewType }) {
           </div>
         </div>
       );
+    case 'bigshort':
+      return (
+        <div className="rounded-xl border border-sky-400/20 bg-[#101824] p-3.5 space-y-2.5">
+          <div className="flex items-center justify-between font-mono-code text-[10px] text-sky-300">
+            <span className="inline-flex items-center gap-1.5">
+              <BarChart3 className="h-3.5 w-3.5" />
+              <span>BigShort</span>
+            </span>
+            <span className="text-emerald-400">SvelteKit + Highcharts</span>
+          </div>
+          <div className="space-y-1.5 text-[11px] text-white/85">
+            <div className="rounded bg-white/[0.06] px-2.5 py-1.5">
+              Market Simulations &amp; AI Insights
+            </div>
+            <div className="rounded bg-white/[0.06] px-2.5 py-1.5">
+              Firebase · Stripe Subscriptions
+            </div>
+          </div>
+        </div>
+      );
     case 'profile-signal':
       return (
         <div className="rounded-xl border border-white/10 bg-[#12161e] p-3.5 space-y-2.5">
