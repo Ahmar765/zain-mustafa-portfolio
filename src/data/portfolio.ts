@@ -132,9 +132,9 @@ export const portfolioData: PortfolioConfig = {
     'INTELLIGENT SYSTEMS',
   ],
   heroBio:
-    'FullStack AI Engineer experienced in designing, developing, and maintaining scalable web, mobile, and AI-powered applications using Next.js, React, Flutter, React Native, SvelteKit, Python, FastAPI, Flask, and Firebase. Microsoft Azure AI Engineer Associate & Google Cloud Professional Machine Learning Engineer.',
+    'FullStack AI Engineer experienced in designing, developing, and maintaining scalable web, mobile, and AI-powered applications using Next.js, React, Flutter, React Native, Python, FastAPI, Flask, and Firebase. Microsoft Azure AI Engineer Associate & Google Cloud Professional Machine Learning Engineer.',
   craftPillars: [
-    { label: 'Full-Stack & Mobile', detail: 'React, Next.js, SvelteKit, TypeScript, Tailwind, Flutter & React Native' },
+    { label: 'Full-Stack & Mobile', detail: 'React, Next.js, TypeScript, Tailwind, Flutter & React Native' },
     { label: 'AI & Machine Learning', detail: 'LLMs, Gemini, Vertex AI & CNNs' },
     { label: 'Backend & Cloud', detail: 'Node.js, Express, Python, FastAPI, Flask, PHP & Firebase' },
   ],
@@ -363,15 +363,15 @@ export const portfolioData: PortfolioConfig = {
         {
           id: 'bigshort-platform',
           title: 'BigShort — Stock Market Simulation & AI Analytics',
-          subtitle: 'SvelteKit, Firebase, Highcharts, AI Insights & Stripe',
+          subtitle: 'Firebase, Highcharts, AI Insights & Stripe',
           description:
-            'Stock market simulation platform built with SvelteKit, Firebase, and Highcharts for interactive trading simulations, real-time market visualizations, and AI-powered trading insights.',
+            'Stock market simulation platform built with Firebase and Highcharts for interactive trading simulations, real-time market visualizations, and AI-powered trading insights.',
           highlights: [
-            'Built real-time interactive market visualizations and trading simulations using SvelteKit and Highcharts',
+            'Built real-time interactive market visualizations and trading simulations using Highcharts and Firebase',
             'Integrated AI-powered analytics, smart trading insights, and responsive desktop/mobile dashboards',
             'Implemented Firebase backend services and Stripe premium subscription billing',
           ],
-          tags: ['SvelteKit', 'Firebase', 'Highcharts', 'AI Analytics', 'Stripe'],
+          tags: ['Firebase', 'Highcharts', 'AI Analytics', 'Stripe'],
           liveUrl: 'https://bigshort.com/',
           liveLabel: 'Visit live app',
           mockupTheme: {
@@ -379,7 +379,7 @@ export const portfolioData: PortfolioConfig = {
             accent: '#38bdf8',
             badge: 'LIVE FINTECH & AI PLATFORM',
             headline: 'Real-time stock market simulations & AI trading insights.',
-            subline: 'Built with SvelteKit, Firebase, Highcharts, and Stripe subscriptions.',
+            subline: 'Built with Firebase, Highcharts, and Stripe subscriptions.',
             ctaText: 'Open Live App',
             previewType: 'bigshort',
           },
@@ -766,7 +766,7 @@ export const portfolioData: PortfolioConfig = {
       bullets: [
         'Certified Microsoft Azure AI Engineer Associate, Google Cloud Professional Machine Learning Engineer, and Academic IELTS Band 7.0 (C1)',
         "Built StudYear (The UK's AI-Powered Education OS) with Next.js, Firebase, Genkit, Google Gemini, Vertex AI, and Stripe",
-        'Built BigShort (bigshort.com) stock market simulation platform with SvelteKit, Firebase, Highcharts, AI insights, and Stripe',
+        'Built BigShort (bigshort.com) stock market simulation platform with Firebase, Highcharts, AI insights, and Stripe',
       ],
       planetStyle: {
         name: 'Kronos AI',
@@ -789,7 +789,6 @@ export const portfolioData: PortfolioConfig = {
         'React Native',
         'React',
         'Next.js',
-        'SvelteKit',
         'FastAPI',
         'Flask',
         'Node.js',

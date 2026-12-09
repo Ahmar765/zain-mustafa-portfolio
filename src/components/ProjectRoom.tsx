@@ -63,7 +63,7 @@ function MockupWidgetPreview({ type }: { type: MockupPreviewType }) {
               <BarChart3 className="h-3.5 w-3.5" />
               <span>BigShort</span>
             </span>
-            <span className="text-emerald-400">SvelteKit + Highcharts</span>
+            <span className="text-emerald-400">Firebase + Highcharts</span>
           </div>
           <div className="space-y-1.5 text-[11px] text-white/85">
             <div className="rounded bg-white/[0.06] px-2.5 py-1.5">
