@@ -224,7 +224,7 @@ export function Hero({
                       viewBox="0 0 360 440"
                       className="relative z-10 h-full w-full"
                       role="img"
-                      aria-label="Muhammad Ahmar Sohail Studio Portrait"
+                      aria-label="Zain Mustafa Studio Portrait"
                     >
                       <defs>
                         <radialGradient id="studioRim" cx="62%" cy="30%" r="58%">

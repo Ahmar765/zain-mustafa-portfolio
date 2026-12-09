@@ -118,11 +118,11 @@ export interface PortfolioConfig {
 }
 
 export const portfolioData: PortfolioConfig = {
-  brandName: 'Ahmar',
-  fullName: 'Muhammad Ahmar Sohail',
+  brandName: 'Zain',
+  fullName: 'Zain Mustafa',
   roleTitle: 'Full Stack Developer',
   locationYear: 'Gujranwala, Pakistan · 2026',
-  heroGreeting: "Hi, I'm Ahmar Sohail.",
+  heroGreeting: "Hi, I'm Zain Mustafa.",
   heroLeadPrefix: 'I build',
   heroRotatingTitles: [
     'AI FOR STUDENTS',
@@ -188,8 +188,6 @@ export const portfolioData: PortfolioConfig = {
             'Stripe',
             'Firestore',
           ],
-          liveUrl: 'https://github.com/Ahmar765/studyear',
-          liveLabel: 'View on GitHub',
           mockupTheme: {
             gradient: 'from-[#1e3a8a] via-[#1d4ed8] to-[#0f172a]',
             accent: '#60a5fa',
@@ -213,8 +211,6 @@ export const portfolioData: PortfolioConfig = {
             'Optional Gemini drafting flow accelerates tailored outreach and profile positioning',
           ],
           tags: ['Chrome Extension', 'JavaScript', 'Side Panel API', 'Gemini AI'],
-          liveUrl: 'https://github.com/Ahmar765/profile-signal',
-          liveLabel: 'View on GitHub',
           mockupTheme: {
             gradient: 'from-[#0f172a] via-[#1e293b] to-[#11100f]',
             accent: '#38bdf8',
@@ -262,8 +258,6 @@ export const portfolioData: PortfolioConfig = {
             'Selenium',
             'Stripe',
           ],
-          liveUrl: 'https://github.com/Ahmar765/Pet-World-App',
-          liveLabel: 'View on GitHub',
           mockupTheme: {
             gradient: 'from-[#7c2d12] via-[#9a3412] to-[#1c1917]',
             accent: '#fb923c',
@@ -294,8 +288,6 @@ export const portfolioData: PortfolioConfig = {
             'Firestore',
             'Background Location',
           ],
-          liveUrl: 'https://github.com/Ahmar765/calling_module',
-          liveLabel: 'View on GitHub',
           mockupTheme: {
             gradient: 'from-[#312e81] via-[#1e1b4b] to-[#11100f]',
             accent: '#818cf8',
@@ -318,8 +310,6 @@ export const portfolioData: PortfolioConfig = {
             'Designed user profiles, instant search, and a listening statistics dashboard',
           ],
           tags: ['React Native', 'Expo', 'JavaScript', 'Firebase', 'REST API'],
-          liveUrl: 'https://github.com/Ahmar765/Spotify-Clone',
-          liveLabel: 'View on GitHub',
           mockupTheme: {
             gradient: 'from-[#14532d] via-[#052e16] to-[#11100f]',
             accent: '#22c55e',
@@ -341,8 +331,6 @@ export const portfolioData: PortfolioConfig = {
             'Structured modular React Native screens and asset pipelines',
           ],
           tags: ['React Native', 'Expo', 'EAS Build', 'Android', 'iOS'],
-          liveUrl: 'https://github.com/Ahmar765/worknex',
-          liveLabel: 'View on GitHub',
           mockupTheme: {
             gradient: 'from-[#0f172a] via-[#1e293b] to-[#141210]',
             accent: '#f59e0b',
@@ -391,7 +379,6 @@ export const portfolioData: PortfolioConfig = {
           ],
           liveUrl: 'https://cadence-53781.web.app',
           liveLabel: 'Visit live app',
-          repoUrl: 'https://github.com/Ahmar765/Reporting-System',
           mockupTheme: {
             gradient: 'from-[#0f172a] via-[#134e4a] to-[#0a1412]',
             accent: '#2dd4bf',
@@ -414,8 +401,6 @@ export const portfolioData: PortfolioConfig = {
             'Crafted a clean, accessible, responsive UI for patients and medical staff',
           ],
           tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Firebase'],
-          liveUrl: 'https://github.com/Ahmar765/Derma-Clinic',
-          liveLabel: 'View on GitHub',
           mockupTheme: {
             gradient: 'from-[#065f46] via-[#064e3b] to-[#0f1714]',
             accent: '#4ade80',
@@ -439,8 +424,6 @@ export const portfolioData: PortfolioConfig = {
             'Connected a lightweight PHP contact endpoint for reliable form delivery',
           ],
           tags: ['React', 'JavaScript', 'CSS Motion', 'PHP', 'Responsive UI'],
-          liveUrl: 'https://github.com/Ahmar765/aibitspace-marketing',
-          liveLabel: 'View on GitHub',
           mockupTheme: {
             gradient: 'from-[#3b0764] via-[#4c1d95] to-[#11100f]',
             accent: '#c084fc',
@@ -619,8 +602,6 @@ export const portfolioData: PortfolioConfig = {
             'Generates clean, verified Excel spreadsheet exports ready for tracking',
           ],
           tags: ['Python', 'Desktop UI', 'Web & CLI', 'Diagnostics', 'Excel Export'],
-          liveUrl: 'https://github.com/Ahmar765/job-finder',
-          liveLabel: 'View on GitHub',
           mockupTheme: {
             gradient: 'from-[#1e293b] via-[#0f172a] to-[#11100f]',
             accent: '#f59e0b',
@@ -643,8 +624,6 @@ export const portfolioData: PortfolioConfig = {
             'Stores sales records locally in structured JSON for fast offline access and reporting',
           ],
           tags: ['Electron', 'JavaScript', 'Node.js', 'HTML/CSS', 'JSON'],
-          liveUrl: 'https://github.com/Ahmar765/Billing-system',
-          liveLabel: 'View on GitHub',
           mockupTheme: {
             gradient: 'from-[#78350f] via-[#451a03] to-[#11100f]',
             accent: '#fb923c',
@@ -666,8 +645,6 @@ export const portfolioData: PortfolioConfig = {
             'Validates and verifies spreadsheet records to eliminate stale or malformed entries',
           ],
           tags: ['Python', 'Data Verification', 'Spreadsheets', 'Automation'],
-          liveUrl: 'https://github.com/Ahmar765/opportunity-radar',
-          liveLabel: 'View on GitHub',
           mockupTheme: {
             gradient: 'from-[#1f2937] via-[#111827] to-[#11100f]',
             accent: '#34d399',

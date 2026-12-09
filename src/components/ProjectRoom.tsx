@@ -368,8 +368,13 @@ function MockupWidgetPreview({ type }: { type: MockupPreviewType }) {
   }
 }
 
+function isLiveAppUrl(url?: string): url is string {
+  return Boolean(url && !url.toLowerCase().includes('github.com'));
+}
+
 function DeliverableMockupCard({ deliverable }: { deliverable: Deliverable }) {
   const { mockupTheme } = deliverable;
+  const liveHref = isLiveAppUrl(deliverable.liveUrl) ? deliverable.liveUrl : null;
 
   return (
     <div
@@ -409,9 +414,9 @@ function DeliverableMockupCard({ deliverable }: { deliverable: Deliverable }) {
             </h4>
             <p className="text-xs leading-relaxed text-white/65">{mockupTheme.subline}</p>
             <div className="pt-1">
-              {deliverable.liveUrl ? (
+              {liveHref ? (
                 <a
-                  href={deliverable.liveUrl}
+                  href={liveHref}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-[#11100f] transition-transform hover:scale-105"
@@ -420,15 +425,7 @@ function DeliverableMockupCard({ deliverable }: { deliverable: Deliverable }) {
                   {mockupTheme.ctaText}
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
-              ) : (
-                <span
-                  className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-[#11100f]"
-                  style={{ backgroundColor: mockupTheme.accent }}
-                >
-                  {mockupTheme.ctaText}
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </span>
-              )}
+              ) : null}
             </div>
           </div>
 
@@ -517,30 +514,17 @@ export function ProjectRoom({
                   ))}
                 </div>
 
-                {(item.liveUrl || item.repoUrl) && (
+                {isLiveAppUrl(item.liveUrl) && (
                   <div className="flex flex-wrap items-center gap-3 pt-2">
-                    {item.liveUrl && (
-                      <a
-                        href={item.liveUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-xs font-semibold text-[#f5f0eb] transition-colors hover:border-[#e87a24]/60 hover:bg-[#e87a24]/10"
-                      >
-                        <span>{item.liveLabel ?? 'View on GitHub'}</span>
-                        <ArrowUpRight className="h-3.5 w-3.5" />
-                      </a>
-                    )}
-                    {item.repoUrl && (
-                      <a
-                        href={item.repoUrl}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="inline-flex items-center gap-2 rounded-full border border-white/10 px-4 py-2 text-xs font-medium text-[#c4bdb5] transition-colors hover:border-white/25 hover:text-white"
-                      >
-                        <span>Source on GitHub</span>
-                        <ArrowUpRight className="h-3.5 w-3.5" />
-                      </a>
-                    )}
+                    <a
+                      href={item.liveUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-xs font-semibold text-[#f5f0eb] transition-colors hover:border-[#e87a24]/60 hover:bg-[#e87a24]/10"
+                    >
+                      <span>{item.liveLabel ?? 'Visit live app'}</span>
+                      <ArrowUpRight className="h-3.5 w-3.5" />
+                    </a>
                   </div>
                 )}
               </div>
