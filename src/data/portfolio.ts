@@ -140,7 +140,7 @@ export const portfolioData: PortfolioConfig = {
   ],
   portraitUrl: '/portrait.jpg',
   email: 'zain.scorpio22@gmail.com',
-  web3formsAccessKey: '',
+  web3formsAccessKey: 'fa2ff19a-904d-409e-9915-fd3ca5e5f838',
   contactFormEndpoint: '',
   phone: '03231614495',
   availabilityLabel: 'FULLSTACK AI ENGINEER · OPEN TO OPPORTUNITIES',
