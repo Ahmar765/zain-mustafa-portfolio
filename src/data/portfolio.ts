@@ -119,7 +119,7 @@ export interface PortfolioConfig {
 }
 
 export const portfolioData: PortfolioConfig = {
-  brandName: 'Zain',
+  brandName: 'Zain Mustafa',
   fullName: 'Zain Mustafa',
   roleTitle: 'FullStack AI Engineer',
   locationYear: 'Gujranwala, Pakistan · 2026',
@@ -139,10 +139,10 @@ export const portfolioData: PortfolioConfig = {
     { label: 'Backend & Cloud', detail: 'Python, FastAPI, Flask & Firebase' },
   ],
   portraitUrl: '/portrait.jpg',
-  email: 'ahmersohail4567@gmail.com',
-  web3formsAccessKey: '7333bd0c-9f2a-4233-a36f-aba166ff910f',
+  email: 'zain.scorpio22@gmail.com',
+  web3formsAccessKey: '',
   contactFormEndpoint: '',
-  phone: '0334-4493383',
+  phone: '03231614495',
   availabilityLabel: 'FULLSTACK AI ENGINEER · OPEN TO OPPORTUNITIES',
   contactHeadlineTop: 'Have a project in mind?',
   contactHeadlineAccent: "Let's build it together.",
@@ -151,7 +151,7 @@ export const portfolioData: PortfolioConfig = {
   socials: [
     { label: 'GitHub', href: 'https://github.com/Ahmar765' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/m-ahmarr' },
-    { label: 'Email', href: 'mailto:ahmersohail4567@gmail.com' },
+    { label: 'Email', href: 'mailto:zain.scorpio22@gmail.com' },
   ],
   doors: [
     {
