@@ -122,7 +122,7 @@ export const portfolioData: PortfolioConfig = {
   brandName: 'Zain Mustafa',
   fullName: 'Zain Mustafa',
   roleTitle: 'FullStack AI Engineer',
-  locationYear: 'Gujranwala, Pakistan · 2026',
+  locationYear: 'Pakistan · 2026',
   heroGreeting: "Hi, I'm Zain Mustafa.",
   heroLeadPrefix: 'I build',
   heroRotatingTitles: [
@@ -134,16 +134,16 @@ export const portfolioData: PortfolioConfig = {
   heroBio:
     'FullStack AI Engineer experienced in designing, developing, and maintaining scalable web, mobile, and AI-powered applications using Next.js, React, Flutter, React Native, SvelteKit, Python, FastAPI, Flask, and Firebase. Microsoft Azure AI Engineer Associate & Google Cloud Professional Machine Learning Engineer.',
   craftPillars: [
-    { label: 'Full-Stack & Mobile', detail: 'Next.js, Flutter & React Native' },
+    { label: 'Full-Stack & Mobile', detail: 'React, Next.js, SvelteKit, TypeScript, Tailwind, Flutter & React Native' },
     { label: 'AI & Machine Learning', detail: 'LLMs, Gemini, Vertex AI & CNNs' },
-    { label: 'Backend & Cloud', detail: 'Python, FastAPI, Flask & Firebase' },
+    { label: 'Backend & Cloud', detail: 'Node.js, Express, Python, FastAPI, Flask, PHP & Firebase' },
   ],
   portraitUrl: '/portrait.jpg',
   email: 'zain.scorpio22@gmail.com',
   web3formsAccessKey: 'fa2ff19a-904d-409e-9915-fd3ca5e5f838',
   contactFormEndpoint: '',
   phone: '03231614495',
-  availabilityLabel: 'FULLSTACK AI ENGINEER · OPEN TO OPPORTUNITIES',
+  availabilityLabel: 'FULLSTACK AI ENGINEER',
   contactHeadlineTop: 'Have a project in mind?',
   contactHeadlineAccent: "Let's build it together.",
   contactDescription:
@@ -693,7 +693,7 @@ export const portfolioData: PortfolioConfig = {
       year: '2018–22',
       period: 'SEP 2018 – DEC 2022',
       title: 'BS, Computer Science',
-      organization: 'University of the Punjab, Gujranwala',
+      organization: 'University of the Punjab',
       bullets: [
         'Completed Bachelor of Science in Computer Science (15/09/2018 – 15/12/2022)',
         'Built strong foundations across Python, JavaScript, PHP, C#, VB.NET, HTML5/CSS, and Data Science',
@@ -716,7 +716,7 @@ export const portfolioData: PortfolioConfig = {
       year: '2022–23',
       period: 'MAY 2022 – SEP 2023',
       title: 'Mobile Application Developer (AI Mobile)',
-      organization: 'Tekscaleup · Gujranwala, Pakistan',
+      organization: 'Tekscaleup · Pakistan',
       bullets: [
         'Led Flutter and React Native developers in designing, developing, testing, and deploying high-performance Android & iOS applications',
         'Designed scalable mobile architectures using Flutter, Dart, React Native, JavaScript/TypeScript, and Agile methodologies',
@@ -739,7 +739,7 @@ export const portfolioData: PortfolioConfig = {
       year: '2023–Now',
       period: 'OCT 2023 – CURRENT',
       title: 'FullStack AI Engineer',
-      organization: 'The WebJobs · Gujranwala, Pakistan',
+      organization: 'The WebJobs · Pakistan',
       bullets: [
         'Designed, developed, and maintained scalable full-stack web and mobile applications using modern frontend and backend technologies',
         'Developed and integrated AI-powered solutions including Generative AI, LLMs, AI APIs, chatbots, and intelligent application features',
